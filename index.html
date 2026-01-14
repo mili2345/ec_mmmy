@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical Care</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:url("FONDO2.jpeg") no-repeat center/cover;
+    min-height:100vh;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    align-items:center;
+    padding:20px 30px;
+    background:rgba(255,255,255,.95);
+}
+
+.logo{
+    font-weight:700;
+    font-size:18px;
+    margin-right:auto;
+}
+
+.menu{
+    display:flex;
+}
+
+.menu a{
+    margin-left:25px;
+    text-decoration:none;
+    color:#444;
+    font-weight:600;
+}
+
+.menu a:hover{
+    color:#f4b221;
+}
+
+/* HAMBURGUESA */
+.hamburger{
+    display:none;
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* HERO */
+.container{
+    padding:80px;
+}
+
+.text-box{
+    background:rgba(255,255,255,.95);
+    padding:40px;
+    border-radius:15px;
+    max-width:420px;
+}
+
+.text-box h1{
+    font-size:45px;
+}
+
+.text-box p{
+    margin:20px 0;
+    color:#555;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+    margin-bottom:10px;
+}
+
+.btn-main{
+    background:#f4b221;
+    color:#fff;
+}
+
+.btn-alt{
+    background:#2c7be5;
+    color:#fff;
+}
+
+/* SECCIONES */
+section{
+    background:#fff;
+    padding:70px 40px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+/* TARJETAS */
+.card{
+    background:#f7f7f7;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:transform .4s, box-shadow .4s;
+    cursor:pointer;
+}
+
+/* HOVER TARJETA */
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 12px 25px rgba(0,0,0,.2);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    transition:transform .4s;
+}
+
+/* HOVER IMAGEN */
+.card:hover img{
+    transform:scale(1.08);
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content i{
+    font-size:30px;
+    color:#2c7be5;
+    margin-bottom:10px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    font-size:14px;
+    color:#555;
+}
+
+/* Card clickeable */
+.card-link {
+    text-decoration: none; /* Quita subrayado */
+    color: inherit; /* Mantiene los colores del contenido */
+    display: block;
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+/* Card */
+.card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover de la card */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Imagen con hover */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+/* Contenido de la card */
+.card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-content i {
+    font-size: 24px;
+    color: #4CAF50;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.card-content h3 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.card-content p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .menu{
+        display:none;
+        flex-direction:column;
+        width:100%;
+        background:#fff;
+        position:absolute;
+        top:70px;
+        left:0;
+    }
+
+    .menu a{
+        padding:15px;
+        border-top:1px solid #ddd;
+    }
+
+    .menu.active{
+        display:flex;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+    .container{
+        padding:30px;
+    }
+
+    .text-box{
+        text-align:center;
+    }
+
+    .text-box h1{
+        font-size:35px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Medical Care</div>
+    <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </div>
+    <nav class="menu" id="menu">
+        <a href="#">Inicio</a>
+        <a href="#salud">Salud</a>
+        <a href="#prevencion">Prevención</a>
+        
+    </nav>
+</header>
+
+<div class="container">
+    <div class="text-box">
+        <h1>MEDICAL<br>Care</h1>
+        <p>Información confiable sobre salud reproductiva y bienestar integral.</p>
+        <button class="btn-main" onclick="location.href='usuarios.php'">REGISTRARSE</button>
+        <button class="btn-alt" onclick="document.getElementById('salud').scrollIntoView({behavior:'smooth'})">
+            INICIO
+        </button>
+    </div>
+</div>
+
+<section id="salud">
+    <h2>Salud Reproductiva</h2>
+    <div class="grid">
+        <a href="infor_bienestar.html" class="card-link">
+        <div class="card">
+            <img src="bienestar.jpeg">
+            <div class="card-content">
+                <i class="fas fa-heartbeat"></i>
+                <h3>Bienestar</h3>
+                <p>Cuidado integral del sistema reproductivo.</p>
+            </div>
+        </div>
+        </a>
+
+        
+          <a href="infor_edu.html" class="card-link">
+        <div class="card">
+            <img src="educacion.jpeg">
+            <div class="card-content">
+                <i class="fas fa-book-medical"></i>
+                <h3>Educación</h3>
+                <p>Información clara y responsable.</p>
+            </div>
+        </div>
+        </a>
+
+         <a href="infor_meto.html" class="card-link">
+        <div class="card">
+            <img src="metodo2.jpeg">
+            <div class="card-content">
+                <i class="fas fa-pills"></i>
+                <h3>Métodos</h3>
+                <p>Opciones anticonceptivas seguras.</p>
+            </div>
+        </div>
+        </a>
+    </div>
+</section>
+
+<section id="prevencion">
+    <h2>Prevención y Cuidado</h2>
+    <div class="grid">
+        <a href="its.html" class="card-link">
+        <div class="card">
+            <img src="its.jpeg">
+            <div class="card-content">
+                <i class="fas fa-shield-virus"></i>
+                <h3>ITS</h3>
+                <p>Prevención de infecciones.</p>
+            </div>
+        </div>
+        </a>
+
+
+        <a href="chequeos.html" class="card-link">
+        <div class="card">
+            <img src="chequeos.jpeg">
+            <div class="card-content">
+                <i class="fas fa-user-md"></i>
+                <h3>Chequeos</h3>
+                <p>Revisiones médicas periódicas.</p>
+            </div>
+        </div>
+        </a>
+
+       <a href="planificacion.html" class="card-link">
+        <div class="card">
+            <img src="planificacion.jpeg">
+            <div class="card-content">
+                <i class="fas fa-baby"></i>
+                <h3>Planificación</h3>
+                <p>Decisiones informadas.</p>
+            </div>
+        </div>
+        </a>
+    </div>
+</section>
+
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

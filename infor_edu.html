@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educación y Conocimiento</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .info-container {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #1976D2;
+            font-size: 32px;
+        }
+
+        h3 {
+            margin-top: 25px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        h4 {
+            margin-top: 15px;
+            color: #1976D2;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 10px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        h4:hover {
+            background-color: #e3f2fd;
+            transform: translateX(5px);
+        }
+
+        p, ul, ol {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        /* Imágenes con hover */
+        .imagenes-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .imagenes-info img.hover-img {
+            width: calc(50% - 10px);
+            border-radius: 10px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+        }
+
+        .imagenes-info img.hover-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Videos */
+        .videos-info iframe {
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        /* Botón volver */
+        .btn-volver {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #1976D2;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-volver:hover {
+            background-color: #1565C0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1976D2;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .imagenes-info img.hover-img {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .imagenes-info img.hover-img {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="info-container">
+    <h2>Educación y Conocimiento</h2>
+
+    <!-- Introducción -->
+    <h3>Introducción</h3>
+    <p>La educación es la base del desarrollo personal y social. A través del conocimiento, las personas adquieren habilidades, valores y competencias que les permiten enfrentar los retos de la vida y construir un futuro mejor. Una educación integral abarca desde el aprendizaje académico hasta la formación emocional, social y ética.</p>
+
+    <!-- Importancia de la educación -->
+    <h3>Importancia de la Educación</h3>
+    <ul>
+        <li>Desarrolla habilidades cognitivas y sociales.</li>
+        <li>Fomenta valores como respeto, tolerancia y responsabilidad.</li>
+        <li>Permite oportunidades de crecimiento personal y profesional.</li>
+        <li>Contribuye al desarrollo de la comunidad y la sociedad.</li>
+        <li>Incentiva el pensamiento crítico y la creatividad.</li>
+    </ul>
+
+    <!-- Consejos para un aprendizaje efectivo -->
+    <h3>Consejos para un Aprendizaje Efectivo</h3>
+    <ol>
+        <li>Establecer horarios de estudio constantes.</li>
+        <li>Tomar notas y resumir conceptos importantes.</li>
+        <li>Participar activamente en clases y debates.</li>
+        <li>Realizar ejercicios prácticos y proyectos.</li>
+        <li>Buscar información adicional mediante libros, videos y cursos online.</li>
+    </ol>
+
+    <!-- Imágenes con hover -->
+    <h3>Recursos Visuales</h3>
+    <div class="imagenes-info">
+        <img src="aprendizajeenclase.jpeg" alt="Aprendizaje en clase" class="hover-img">
+        <img src="LECTURAYESTUDIO.jpeg" alt="Lectura y estudio" class="hover-img">
+        <img src="EDUCACIONDIGITAL.jpeg" alt="Educación digital" class="hover-img">
+        <img src="TRABAJOENEQUIPO.jpeg" alt="Trabajo en equipo" class="hover-img">
+    </div>
+
+    <!-- Videos educativos -->
+    <h3>Videos Educativos</h3>
+    <div class="videos-info">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_1" frameborder="0" allowfullscreen></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_2" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <!-- Preguntas frecuentes con hover -->
+    <h3>Preguntas Frecuentes</h3>
+    <div class="faq">
+        <h4>¿Por qué es importante la educación desde la infancia?</h4>
+        <p>La educación temprana desarrolla habilidades cognitivas, emocionales y sociales fundamentales para el desarrollo integral del niño.</p>
+
+        <h4>¿Cómo mejorar mi capacidad de aprendizaje?</h4>
+        <p>Organizando tu tiempo, tomando notas, haciendo resúmenes, participando en clases y practicando con ejercicios prácticos.</p>
+
+        <h4>¿Qué recursos puedo usar para estudiar mejor?</h4>
+        <p>Libros, videos educativos, cursos online, aplicaciones educativas y grupos de estudio colaborativo.</p>
+
+        <h4>¿Cuál es la relación entre educación y desarrollo personal?</h4>
+        <p>La educación fomenta habilidades, valores y competencias que permiten tomar decisiones, resolver problemas y crecer personal y profesionalmente.</p>
+    </div>
+
+    <!-- Botón volver -->
+    <a href="index.html" class="btn-volver"><i class="fas fa-arrow-left"></i> Volver</a>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 MedicalCare. Todos los derechos reservados. - Mily Enciso</p>
+    <p>Contacto: <a href="medicalcare@gmail.com">medicalcare@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

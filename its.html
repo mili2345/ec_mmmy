@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITS - Infecciones de Transmisión Sexual</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .info-container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 20px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #D32F2F;
+            font-size: 32px;
+        }
+
+        h3 {
+            margin-top: 30px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        h4 {
+            margin-top: 15px;
+            color: #D32F2F;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 10px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        h4:hover {
+            background-color: #ffebee;
+            transform: translateX(5px);
+        }
+
+        p, ul, ol {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        /* Imágenes con hover */
+        .imagenes-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .imagenes-info img.hover-img {
+            width: calc(50% - 10px);
+            border-radius: 10px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+        }
+
+        .imagenes-info img.hover-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Videos */
+        .videos-info iframe {
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        /* Botón volver */
+        .btn-volver {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #D32F2F;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-volver:hover {
+            background-color: #B71C1C;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #D32F2F;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .imagenes-info img.hover-img {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .imagenes-info img.hover-img {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="info-container">
+    <h2>ITS - Infecciones de Transmisión Sexual</h2>
+
+    <!-- Introducción -->
+    <h3>Introducción</h3>
+    <p>Las ITS son infecciones que se transmiten principalmente a través del contacto sexual, ya sea vaginal, anal u oral, con una persona infectada. También pueden transmitirse de madre a hijo durante el embarazo, parto o lactancia, y por contacto con sangre infectada. Detectarlas y tratarlas a tiempo es clave para prevenir complicaciones graves y proteger la salud de la comunidad.</p>
+
+    <!-- Tipos de ITS -->
+    <h3>Tipos de ITS</h3>
+    <p>Existen diferentes tipos de ITS, causadas por virus, bacterias o parásitos:</p>
+    <ul>
+        <li><strong>VIH/SIDA:</strong> Virus que debilita el sistema inmunológico. Síntomas: fatiga, fiebre, pérdida de peso, infecciones frecuentes.</li>
+        <li><strong>Clamidia:</strong> Bacteria. Síntomas: secreción, ardor al orinar, dolor abdominal.</li>
+        <li><strong>Gonorrea:</strong> Bacteria. Síntomas: secreción, ardor al orinar, dolor testicular o abdominal.</li>
+        <li><strong>Sífilis:</strong> Bacteria. Síntomas: llagas indoloras, sarpullido, fiebre, dolor muscular.</li>
+        <li><strong>Virus del Papiloma Humano (VPH):</strong> Virus. Puede causar verrugas genitales y cáncer cervical o anal.</li>
+        <li><strong>Herpes genital:</strong> Virus HSV-1 o HSV-2. Síntomas: ampollas dolorosas, picazón.</li>
+        <li><strong>Tricomoniasis:</strong> Parásito. Síntomas: secreción, picazón, mal olor.</li>
+        <li><strong>Hepatitis B y C:</strong> Virus. Síntomas: ictericia, fatiga, fiebre, problemas hepáticos.</li>
+    </ul>
+
+    <!-- Prevención -->
+    <h3>Prevención de las ITS</h3>
+    <ul>
+        <li>Usar preservativos en todas las relaciones sexuales.</li>
+        <li>Tener parejas sexuales estables y conocer su estado de salud.</li>
+        <li>Realizar pruebas médicas periódicas.</li>
+        <li>Vacunarse contra VPH y hepatitis B.</li>
+        <li>No compartir agujas ni objetos que puedan tener sangre.</li>
+        <li>Evitar consumo de drogas intravenosas que aumenten el riesgo de transmisión.</li>
+    </ul>
+
+    <!-- Tratamiento -->
+    <h3>Tratamiento de las ITS</h3>
+    <p>El tratamiento depende del tipo de infección:</p>
+    <ul>
+        <li><strong>Infecciones bacterianas:</strong> se tratan con antibióticos específicos.</li>
+        <li><strong>Infecciones virales:</strong> algunos virus no tienen cura, pero se pueden controlar con antivirales.</li>
+        <li><strong>Parásitos:</strong> tratamiento con medicamentos antiparasitarios.</li>
+    </ul>
+    <p>Es fundamental seguir las indicaciones médicas y no automedicarse.</p>
+
+    <!-- Imágenes con hover -->
+    <h3>Recursos Visuales</h3>
+    <div class="imagenes-info">
+        <img src="prevencionits.jpeg" alt="Prevención ITS" class="hover-img">
+        <img src="chequeo.jpeg" alt="Chequeo médico ITS" class="hover-img">
+        <img src="condicons.jpeg" alt="Educación sexual" class="hover-img">
+        <img src="vacunacion.jpeg" alt="Vacunación" class="hover-img">
+    </div>
+
+    <!-- Videos educativos -->
+    <h3>Videos Educativos</h3>
+    <div class="videos-info">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_1" frameborder="0" allowfullscreen></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_2" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <!-- Preguntas frecuentes -->
+    <h3>Preguntas Frecuentes</h3>
+    <div class="faq">
+        <h4>¿Qué síntomas indican una posible ITS?</h4>
+        <p>Secreción anormal, dolor al orinar, llagas, picazón, sarpullido, fiebre o dolor abdominal.</p>
+
+        <h4>¿Todas las ITS tienen síntomas?</h4>
+        <p>No, algunas ITS como VIH y clamidia pueden ser asintomáticas, por eso es importante realizar chequeos periódicos.</p>
+
+        <h4>¿Puedo transmitir una ITS sin saber que la tengo?</h4>
+        <p>Sí, muchas ITS se transmiten incluso cuando no hay síntomas visibles.</p>
+
+        <h4>¿Se puede prevenir una ITS de forma 100% efectiva?</h4>
+        <p>El uso de preservativos reduce significativamente el riesgo, pero algunas infecciones pueden transmitirse por contacto con la piel o fluidos, por lo que la educación y pruebas periódicas son esenciales.</p>
+
+        <h4>¿Qué hacer si sospecho que tengo una ITS?</h4>
+        <p>Acudir inmediatamente a un profesional de la salud, realizar pruebas diagnósticas y seguir el tratamiento recomendado.</p>
+    </div>
+
+    <!-- Botón volver -->
+    <a href="index.html" class="btn-volver"><i class="fas fa-arrow-left"></i> Volver</a>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 MedicalCare. Todos los derechos reservados. - Mily Enciso</p>
+    <p>Contacto: <a href="medicalcare@gmail.com">medicalcare@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

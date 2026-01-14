@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienestar y Salud Reproductiva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Contenedor general */
+        .info-container {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        .info-container h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #4CAF50;
+            font-size: 32px;
+        }
+
+        .info-container h3 {
+            margin-top: 25px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        .info-container h4 {
+            margin-top: 15px;
+            color: #4CAF50;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 10px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .info-container h4:hover {
+            background-color: #e0f2f1;
+            transform: translateX(5px);
+        }
+
+        .info-container p, .info-container ul, .info-container ol {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .info-container ul, .info-container ol {
+            padding-left: 20px;
+        }
+
+        /* Imágenes con hover */
+        .imagenes-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .imagenes-info img.hover-img {
+            width: calc(50% - 10px);
+            border-radius: 10px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+        }
+
+        .imagenes-info img.hover-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Videos */
+        .videos-info iframe {
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        /* Botón volver */
+        .btn-volver {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-volver:hover {
+            background-color: #43a047;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .imagenes-info img.hover-img {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .imagenes-info img.hover-img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="info-container">
+    <h2>Bienestar y Salud Reproductiva</h2>
+
+    <!-- Introducción -->
+    <h3>Introducción</h3>
+    <p>El bienestar integral incluye la salud física, mental y emocional. La salud reproductiva es un pilar fundamental para mantener un estilo de vida saludable y prevenir enfermedades. Conocer y cuidar tu cuerpo es esencial para mejorar la calidad de vida.</p>
+
+    <!-- Hábitos saludables -->
+    <h3>Hábitos Saludables</h3>
+    <ul>
+        <li>Alimentación balanceada: frutas, verduras, proteínas y fibra.</li>
+        <li>Ejercicio regular: al menos 30 minutos diarios de actividad física.</li>
+        <li>Chequeos médicos periódicos: exámenes preventivos según tu edad.</li>
+        <li>Reducción del estrés: meditación, yoga o hobbies relajantes.</li>
+        <li>Evitar consumo excesivo de alcohol y tabaco.</li>
+    </ul>
+
+    <!-- Consejos prácticos -->
+    <h3>Consejos Prácticos</h3>
+    <ol>
+        <li>Descansar adecuadamente entre 7 y 9 horas por noche.</li>
+        <li>Mantener una hidratación óptima.</li>
+        <li>Conocer tu ciclo y cambios hormonales.</li>
+        <li>Vacunarse y realizar estudios preventivos.</li>
+        <li>Hablar con profesionales de la salud ante cualquier duda.</li>
+    </ol>
+
+    <!-- Imágenes con hover -->
+    <h3>Recursos Visuales</h3>
+    <div class="imagenes-info">
+        <img src="alimentacionS.jpeg" alt="Alimentación saludable" class="hover-img">
+        <img src="ejercicosfisicos.jpeg" alt="Ejercicio físico" class="hover-img">
+        <img src="chequeosfisicos.jpeg" alt="Chequeos médicos" class="hover-img">
+        <img src="relajacion.jpeg" alt="Relajación" class="hover-img">
+    </div>
+
+    <!-- Videos educativos -->
+    <h3>Videos Educativos</h3>
+    <div class="videos-info">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_1" frameborder="0" allowfullscreen></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_2" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <!-- Preguntas frecuentes con hover en secciones -->
+    <h3>Preguntas Frecuentes</h3>
+    <div class="faq">
+        <h4>¿Qué es la salud reproductiva?</h4>
+        <p>Es el estado de bienestar físico, mental y social relacionado con los sistemas reproductivos.</p>
+
+        <h4>¿Cada cuánto debo hacerme estudios preventivos?</h4>
+        <p>Depende de la edad y sexo. Lo recomendable es consultar a tu médico para un plan personalizado.</p>
+
+        <h4>¿Cómo puedo reducir el estrés?</h4>
+        <p>Con actividades como yoga, meditación, respiración profunda y mantener tiempo libre para hobbies.</p>
+
+        <h4>¿Qué hábitos ayudan al bienestar integral?</h4>
+        <p>Alimentación balanceada, ejercicio regular, descanso adecuado y chequeos médicos periódicos.</p>
+    </div>
+
+    <!-- Botón volver -->
+    <a href="index.html" class="btn-volver"><i class="fas fa-arrow-left"></i> Volver</a>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 MedicalCare. Todos los derechos reservados. - Mily Enciso</p>
+    <p>Contacto: <a href="medicalcare@gmail.com">medicalcare@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificación Familiar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .info-container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 20px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #388E3C;
+            font-size: 32px;
+        }
+
+        h3 {
+            margin-top: 25px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        h4 {
+            margin-top: 15px;
+            color: #388E3C;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 10px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        h4:hover {
+            background-color: #e8f5e9;
+            transform: translateX(5px);
+        }
+
+        p, ul, ol {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        /* Imágenes con hover */
+        .imagenes-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .imagenes-info img.hover-img {
+            width: calc(50% - 10px);
+            border-radius: 10px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+        }
+
+        .imagenes-info img.hover-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Videos */
+        .videos-info iframe {
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        /* Botón volver */
+        .btn-volver {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #388E3C;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-volver:hover {
+            background-color: #2E7D32;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #388E3C;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .imagenes-info img.hover-img {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .imagenes-info img.hover-img {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="info-container">
+    <h2>Planificación Familiar</h2>
+
+    <!-- Introducción -->
+    <h3>Introducción</h3>
+    <p>La planificación familiar es un conjunto de prácticas y métodos que permiten a las personas y parejas decidir de manera informada el número de hijos que desean tener y el momento en que desean concebirlos. Esto contribuye a la salud, bienestar y calidad de vida de la familia.</p>
+
+    <!-- Importancia -->
+    <h3>Importancia de la Planificación Familiar</h3>
+    <ul>
+        <li>Permite a las familias controlar el tamaño y la planificación de los hijos.</li>
+        <li>Favorece la salud reproductiva y reduce riesgos en embarazos no planificados.</li>
+        <li>Contribuye al bienestar económico y social de la familia.</li>
+        <li>Ayuda a prevenir enfermedades y promover la educación y oportunidades de los hijos.</li>
+    </ul>
+
+    <!-- Métodos de planificación -->
+    <h3>Métodos de Planificación Familiar</h3>
+    <ul>
+        <li><strong>Métodos hormonales:</strong> pastillas, inyecciones, implantes y parches.</li>
+        <li><strong>Métodos de barrera:</strong> preservativos masculino y femenino, diafragmas y esponjas.</li>
+        <li><strong>Dispositivos intrauterinos (DIU):</strong> de cobre o hormonales.</li>
+        <li><strong>Métodos naturales:</strong> ritmo, temperatura basal y moco cervical.</li>
+        <li><strong>Métodos definitivos:</strong> ligadura de trompas y vasectomía.</li>
+    </ul>
+
+    <!-- Beneficios -->
+    <h3>Beneficios de la Planificación Familiar</h3>
+    <ul>
+        <li>Reducción de embarazos no deseados.</li>
+        <li>Mejor planificación de recursos y economía familiar.</li>
+        <li>Prevención de complicaciones en embarazos de alto riesgo.</li>
+        <li>Mayor oportunidad de educación y desarrollo personal para los hijos.</li>
+        <li>Promueve la salud física y mental de la madre y el padre.</li>
+    </ul>
+
+    <!-- Imágenes con hover -->
+    <h3>Recursos Visuales</h3>
+    <div class="imagenes-info">
+        <img src="plani.jpeg" alt="Planificación familiar pareja" class="hover-img">
+        <img src="metodosanticon.jpeg"Métodos anticonceptivos" class="hover-img">
+        <img src="consultorio.jpeg" alt="Consultorio médico" class="hover-img">
+        <img src="educacionsexual.jpeg" alt="Educación sexual" class="hover-img">
+    </div>
+
+    <!-- Videos educativos -->
+    <h3>Videos Educativos</h3>
+    <div class="videos-info">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_PLANIFICACION1" frameborder="0" allowfullscreen></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_PLANIFICACION2" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <!-- Preguntas frecuentes -->
+    <h3>Preguntas Frecuentes</h3>
+    <div class="faq">
+        <h4>¿Qué es la planificación familiar?</h4>
+        <p>Es el conjunto de métodos y decisiones que permiten a las personas planear el número y espaciamiento de sus hijos, protegiendo la salud de la familia.</p>
+
+        <h4>¿Todos los métodos son seguros?</h4>
+        <p>Sí, si se utilizan correctamente y bajo supervisión médica, todos los métodos aprobados son seguros y efectivos.</p>
+
+        <h4>¿Los métodos afectan la fertilidad futura?</h4>
+        <p>La mayoría de los métodos son reversibles y no afectan la fertilidad futura. Los métodos definitivos como la ligadura de trompas son permanentes.</p>
+
+        <h4>¿Es solo responsabilidad de la mujer?</h4>
+        <p>No, la planificación familiar es responsabilidad compartida entre la pareja y requiere comunicación y decisiones conjuntas.</p>
+
+        <h4>¿Se puede combinar más de un método?</h4>
+        <p>Sí, combinar métodos (por ejemplo, preservativo y pastilla) aumenta la eficacia y protege contra ITS y embarazos no deseados.</p>
+    </div>
+
+    <!-- Botón volver -->
+    <a href="index.html" class="btn-volver"><i class="fas fa-arrow-left"></i> Volver</a>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 MedicalCare. Todos los derechos reservados. - Mily Enciso</p>
+    <p>Contacto: <a href="medicalcare@gmail.com">medicalcare@gmail.com</a></p>
+</footer>
+</body>
+</html>

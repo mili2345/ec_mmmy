@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métodos Anticonceptivos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .info-container {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #FF5722;
+            font-size: 32px;
+        }
+
+        h3 {
+            margin-top: 25px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        h4 {
+            margin-top: 15px;
+            color: #FF5722;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 10px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        h4:hover {
+            background-color: #fff3e0;
+            transform: translateX(5px);
+        }
+
+        p, ul, ol {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        /* Imágenes con hover */
+        .imagenes-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .imagenes-info img.hover-img {
+            width: calc(50% - 10px);
+            border-radius: 10px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            cursor: pointer;
+        }
+
+        .imagenes-info img.hover-img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Videos */
+        .videos-info iframe {
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        /* Botón volver */
+        .btn-volver {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #FF5722;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-volver:hover {
+            background-color: #E64A19;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #FF5722;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .imagenes-info img.hover-img {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .imagenes-info img.hover-img {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="info-container">
+    <h2>Métodos Anticonceptivos</h2>
+
+    <!-- Introducción -->
+    <h3>Introducción</h3>
+    <p>Los métodos anticonceptivos son herramientas esenciales para el control de la natalidad, la planificación familiar y la salud reproductiva. Elegir un método adecuado depende de la edad, el estado de salud, el estilo de vida y las necesidades personales de cada individuo. Conocer los diferentes métodos permite tomar decisiones informadas y responsables.</p>
+
+    <!-- Tipos de métodos -->
+    <h3>Tipos de Métodos Anticonceptivos</h3>
+    <ul>
+        <li><strong>Hormonales:</strong> pastillas, parches, inyecciones, implantes.</li>
+        <li><strong>De barrera:</strong> preservativos masculino y femenino, diafragmas, esponjas.</li>
+        <li><strong>Dispositivos intrauterinos (DIU):</strong> de cobre o hormonales.</li>
+        <li><strong>Métodos naturales:</strong> método del ritmo, temperatura basal, moco cervical.</li>
+        <li><strong>Definitivos:</strong> ligadura de trompas o vasectomía.</li>
+    </ul>
+
+    <!-- Consejos para elegir un método -->
+    <h3>Consejos para Elegir un Método</h3>
+    <ol>
+        <li>Consultar a un profesional de la salud antes de iniciar cualquier método.</li>
+        <li>Conocer los efectos secundarios y beneficios de cada método.</li>
+        <li>Elegir un método que se adapte a tu estilo de vida y necesidades.</li>
+        <li>Usar métodos de barrera para prevenir infecciones de transmisión sexual.</li>
+        <li>Revisar periódicamente tu método y cambiar si es necesario.</li>
+    </ol>
+
+    <!-- Imágenes con hover -->
+    <h3>Recursos Visuales</h3>
+    <div class="imagenes-info">
+        <img src="pastillasanti.jpeg" alt="Pastillas anticonceptivas" class="hover-img">
+        <img src="preservativos.jpeg" alt="Preservativos" class="hover-img">
+        <img src="diu.jpeg" alt="DIU" class="hover-img">
+        <img src="metodosnaturales.jpeg" alt="Métodos naturales" class="hover-img">
+    </div>
+
+    <!-- Videos educativos -->
+    <h3>Videos Educativos</h3>
+    <div class="videos-info">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_1" frameborder="0" allowfullscreen></iframe>
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO_ID_2" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <!-- Preguntas frecuentes con hover -->
+    <h3>Preguntas Frecuentes</h3>
+    <div class="faq">
+        <h4>¿Qué método anticonceptivo es más efectivo?</h4>
+        <p>Los métodos hormonales y los DIU son los más efectivos cuando se usan correctamente, con tasas de efectividad superiores al 99%.</p>
+
+        <h4>¿Los preservativos previenen enfermedades?</h4>
+        <p>Sí, los preservativos son los únicos métodos que protegen contra las infecciones de transmisión sexual (ITS).</p>
+
+        <h4>¿Los métodos naturales son confiables?</h4>
+        <p>Son menos confiables que los métodos hormonales o de barrera. Requieren seguimiento y disciplina rigurosa.</p>
+
+        <h4>¿Se puede cambiar de método?</h4>
+        <p>Sí, siempre es recomendable revisar periódicamente tu método y cambiarlo si hay efectos secundarios o necesidades diferentes.</p>
+    </div>
+
+    <!-- Botón volver -->
+    <a href="index.html" class="btn-volver"><i class="fas fa-arrow-left"></i> Volver</a>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 MedicalCare. Todos los derechos reservados. - Mily Enciso</p>
+    <p>Contacto: <a href="medicalcare@gmail.com">medicalcare@gmail.com</a></p>
+</footer>
+
+
+</body>
+</html>
